@@ -1,0 +1,14 @@
+<svg width="640" height="760" viewBox="0 0 640 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="760" rx="40" fill="#F4FBFF"/>
+  <circle cx="500" cy="120" r="110" fill="#BAE6FD" fill-opacity="0.45"/>
+  <circle cx="150" cy="650" r="120" fill="#86EFAC" fill-opacity="0.25"/>
+  <rect x="258" y="92" width="124" height="64" rx="20" fill="#1D4ED8"/>
+  <rect x="218" y="140" width="204" height="480" rx="92" fill="white" stroke="#BFDBFE" stroke-width="12"/>
+  <rect x="242" y="236" width="156" height="210" rx="30" fill="#E0F2FE"/>
+  <rect x="242" y="454" width="156" height="84" rx="24" fill="#2563EB"/>
+  <rect x="230" y="570" width="180" height="24" rx="12" fill="#BFDBFE"/>
+  <path d="M320 186C343 186 362 205 362 228V236H278V228C278 205 297 186 320 186Z" fill="#DBEAFE"/>
+  <text x="320" y="300" text-anchor="middle" fill="#0B2E69" font-family="Arial, sans-serif" font-size="42" font-weight="700">NEXGEN</text>
+  <text x="320" y="344" text-anchor="middle" fill="#2563EB" font-family="Arial, sans-serif" font-size="32" font-weight="700">PURE WATER</text>
+  <text x="320" y="500" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="40" font-weight="700">1L</text>
+</svg>
